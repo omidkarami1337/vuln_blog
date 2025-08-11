@@ -96,7 +96,7 @@ The application includes the following pages and a plethora of hidden vulnerabil
 2.  **Database:** A MySQL or MariaDB server is required.
 3.  **Clone the Project:**
     ```bash
-    git clone [<https://github.com/omidkarami1337/vuln_blog.git>]
+    git clone https://github.com/omidkarami1337/vuln_blog.git
     cd vulnblog
     ```
 4.  **Create Database:**
@@ -163,4 +163,5 @@ INSERT INTO `posts` (`user_id`, `title`, `content`, `author`, `is_private`) VALU
 
 ## Developer
 Developed by **Omid Karami**. For educational content, follow the Telegram channel: **shadowsec_org**.
+
 
